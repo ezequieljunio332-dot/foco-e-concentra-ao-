@@ -1,0 +1,98 @@
+# TODO – Página de Vendas do E-book "Como ter mais **Foco e Concentração**"
+
+## 🎨 Estilo da Página
+
+* Layout profissional
+* Paleta de cores predominante: **azul escuro**
+* Design limpo, organizado e de alta legibilidade
+
+---
+
+## 🏷️ Título Principal
+
+**Como ter mais *FOCO E CONCENTRAÇÃO***
+
+* As palavras **FOCO E CONCENTRAÇÃO** devem ter maior destaque (tamanho, peso da fonte ou cor)
+
+## 📝 Subtítulo
+
+"Guia completo com 25 páginas para transformar sua produtividade"
+
+---
+
+## 🖼️ Inserir a Imagem da Capa do E-book
+
+Usar a imagem enviada pelo usuário na seção principal da landing page.
+
+`/mnt/data/1763498931.png`
+
+---
+
+## 💰 Oferta Promocional
+
+* **Preço original:** R$ 79,90
+* **Preço promocional:** **R$ 19,90**
+* Exibir de forma **chamativa** (cores vibrantes que contrastem com o tema azul escuro)
+* Mostrar o valor original riscado e o desconto destacado
+
+---
+
+## 📘 Especificações do E-book
+
+Incluir seção com os detalhes:
+
+* 25 páginas objetivas e práticas
+* Estratégias para melhorar foco e concentração
+* Técnicas baseadas em hábitos, neurociência e produtividade
+* Exercícios práticos
+* Design profissional e leitura fácil
+* Conteúdo ideal para estudantes, profissionais e empreendedores
+
+---
+
+## 🛒 Botão de Compra
+
+Texto do botão:
+
+**PAGUE COM O PIX**
+
+* Botão grande e chamativo
+* Cor que se destaque sobre o fundo azul escuro
+* Deve levar diretamente para o checkout
+
+---
+
+## ✔️ Estrutura sugerida da página
+
+1. **Header**
+
+   * Logotipo (opcional)
+   * Título principal
+   * Subtítulo
+
+2. **Seção principal (Hero)**
+
+   * Imagem do e-book
+   * Oferta promocional
+   * Botão "PAGUE COM O PIX"
+
+3. **Benefícios e descrição do conteúdo**
+
+   * Lista de tópicos sobre o que o leitor vai aprender
+
+4. **Especificações do E-book**
+
+5. **Chamada final para ação (CTA)**
+
+   * Repetir oferta
+   * Botão de compra novamente
+
+---
+
+## Observações
+
+* Manter consistência visual com tons de azul escuro
+* Utilizar fontes modernas e de alta leitura
+* Evitar excesso de texto em blocos longos
+
+---
